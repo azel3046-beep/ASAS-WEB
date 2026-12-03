@@ -1,0 +1,52 @@
+<?php
+
+return [
+    'alpha_dash' => ':attribute hanya boleh berisi huruf, angka, strip, dan garis bawah.',
+    'array' => ':attribute harus berupa array.',
+    'between' => [
+        'numeric' => ':attribute harus di antara :min dan :max.',
+        'string' => ':attribute harus di antara :min dan :max karakter.',
+    ],
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'image' => ':attribute harus berupa gambar.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'integer' => ':attribute harus berupa angka bulat.',
+    'max' => [
+        'array' => ':attribute maksimal :max item.',
+        'file' => ':attribute maksimal :max kilobyte.',
+        'numeric' => ':attribute maksimal :max.',
+        'string' => ':attribute maksimal :max karakter.',
+    ],
+    'min' => [
+        'numeric' => ':attribute minimal :min.',
+        'string' => ':attribute minimal :min karakter.',
+    ],
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'unique' => ':attribute sudah dipakai.',
+    'uploaded' => ':attribute gagal diupload.',
+    'url' => 'Format :attribute tidak valid (awali dengan https://).',
+
+    'attributes' => [
+        'username' => 'Username',
+        'name' => 'Nama',
+        'email' => 'Email',
+        'password' => 'Password',
+        'kelas' => 'Kelas',
+        'umur' => 'Umur',
+        'nis' => 'NIS',
+        'nik' => 'NIK',
+        'no_hp' => 'No HP',
+        'bio' => 'Deskripsi',
+        'avatar' => 'Foto profil',
+        'title' => 'Judul',
+        'category_id' => 'Kategori',
+        'description' => 'Deskripsi',
+        'itch_url' => 'Link itch.io',
+        'cover' => 'Cover',
+        'screenshots' => 'Screenshot',
+        'screenshots.*' => 'Screenshot',
+    ],
+];

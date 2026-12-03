@@ -23,7 +23,12 @@ class User extends Authenticatable
 
     public function isAdmin(): bool
     {
-        return $this->role === 'admin';
+        return $this->hasRole('admin');
+    }
+
+    public function hasRole(string $role): bool
+    {
+        return trim((string) $this->role) === $role;
     }
 
     public function games(): HasMany

@@ -2945,3 +2945,12 @@
 #79 C:/Users/USER/Downloads/vierraloka/vierraloka/vendor/laravel/framework/src/Illuminate/Foundation/resources/server.php(23): require_once('C://Users//USER//D...')
 #80 {main}
 "} 
+[2026-12-03 14:38:48] local.ERROR: Command "tinker" is not defined. {"exception":"[object] (Symfony\\Component\\Console\\Exception\\CommandNotFoundException(code: 0): Command \"tinker\" is not defined. at C:/Users/USER/Downloads/vierraloka/vierraloka/vendor/symfony/console/Application.php:760)
+[stacktrace]
+#0 C:/Users/USER/Downloads/vierraloka/vierraloka/vendor/symfony/console/Application.php(299): Symfony/Component/Console/Application->find('tinker')
+#1 C:/Users/USER/Downloads/vierraloka/vierraloka/vendor/symfony/console/Application.php(196): Symfony/Component/Console/Application->doRun(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#2 C:/Users/USER/Downloads/vierraloka/vierraloka/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(202): Symfony/Component/Console/Application->run(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#3 C:/Users/USER/Downloads/vierraloka/vierraloka/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(1235): Illuminate/Foundation/Console/Kernel->handle(Object(Symfony/Component/Console/Input/ArgvInput), Object(Symfony/Component/Console/Output/ConsoleOutput))
+#4 C:/Users/USER/Downloads/vierraloka/vierraloka/artisan(14): Illuminate/Foundation/Application->handleCommand(Object(Symfony/Component/Console/Input/ArgvInput))
+#5 {main}
+"} 

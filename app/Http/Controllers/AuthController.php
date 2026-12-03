@@ -22,7 +22,7 @@ class AuthController extends Controller
             'password' => ['required'],
         ]);
 
-        if (! Auth::attempt($credentials, $request->boolean('remember'))) {
+        if (!Auth::attempt($credentials, $request->boolean('remember'))) {
             throw ValidationException::withMessages([
                 'email' => 'Email atau password salah.',
             ]);
@@ -30,7 +30,10 @@ class AuthController extends Controller
 
         $request->session()->regenerate();
 
-        $home = Auth::user()->isAdmin() ? route('admin.dashboard') : route('home');
+        $user = Auth::user();
+        $home = $user->isAdmin()
+            ? route('admin.dashboard')
+            : route('home');
 
         return redirect()->intended($home);
     }
@@ -54,17 +57,23 @@ class AuthController extends Controller
             'password' => ['required', 'string', 'min:6', 'confirmed'],
         ]);
 
-        $user = User::create($data + ['role' => 'user', 'theme' => 'dark']);
+        $user = User::create($data + [
+            'role' => 'user',
+            'theme' => 'dark',
+        ]);
 
         Auth::login($user);
+
         $request->session()->regenerate();
 
-        return redirect()->route('home')->with('success', 'Akun berhasil dibuat. Selamat datang di Vierraloka!');
+        return redirect()->route('home')
+            ->with('success', 'Akun berhasil dibuat. Selamat datang di Vierraloka!');
     }
 
     public function logout(Request $request): RedirectResponse
     {
         Auth::logout();
+
         $request->session()->invalidate();
         $request->session()->regenerateToken();
 

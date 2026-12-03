@@ -16,7 +16,9 @@ return Application::configure(basePath: dirname(__DIR__))
         ]);
 
         $middleware->redirectGuestsTo('/login');
-        $middleware->redirectUsersTo(fn () => auth()->user()?->isAdmin() ? '/admin' : '/');
+        $middleware->redirectUsersTo(fn () => auth()->user()?->isAdmin()
+            ? route('admin.dashboard')
+            : route('home'));
     })
     ->withExceptions(function (Exceptions $exceptions) {
         //
